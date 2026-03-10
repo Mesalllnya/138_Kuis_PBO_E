@@ -17,8 +17,8 @@ public class Main {
             try {
             System.out.println("Pengiriman ke-"+(jumlahSukses+1));
             System.out.print("Nomor Resi(diawali 'EXP'): ");String noRes= input.next();
-            System.out.println("Jalan: ");String jalan= input.next();
-            System.out.print("Kota: ");String kota= input.nextLine();
+            System.out.print("Jalan: ");String jalan= input.next();
+            System.out.print("Kota: ");String kota= input.next();
             System.out.print("Berat Paket: ");double beratPaket= input.nextDouble();
             System.out.print("kode Pos: ");String koPos= input.nextLine();
             System.out.print("pilih layanan(1=reg, 2=vip, 3=instan): ");
